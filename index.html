@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ignacio Gandolfo 2025 — Cerca de la gente</title>
+    <meta
+      name="description"
+      content="Micrositio oficial: propuestas, agenda, transparencia y cómo participar en la campaña."
+    />
+
+    <!-- OpenGraph / SEO -->
+    <meta property="og:title" content="Ignacio Gandolfo 2025" />
+    <meta
+      property="og:description"
+      content="Propuestas, agenda y cómo participar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/cover.jpg" />
+
+    <link rel="icon" href="/favicon.ico" />
+
+    <!-- Google Analytics 4 (gtag) — DESCOMENTAR y poner ID real (G-XXXXXXXXXX) -->
+    <!--
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+</script>
+-->
+
+    <!-- Meta Pixel — DESCOMENTAR y poner ID real (XXXXXXXXXXXXXXX) -->
+    <!--
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)
+}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'XXXXXXXXXXXXXXX');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=XXXXXXXXXXXXXXX&ev=PageView&noscript=1"/></noscript>
+-->
+
+    <script>
+      // Endpoint opcional de analytics. Podés usar un backend local para pruebas:
+      // window.__ANALYTICS_ENDPOINT = 'http://localhost:8787/events';
+      // En producción, cambiá al dominio real:
+      // window.__ANALYTICS_ENDPOINT = 'https://api.tu-dominio.com/events';
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
